@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basilio State University - Clubs</title>
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Belanosima:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            background-color: rgb(182, 27, 86);
+            font-family: "Belanosima", sans-serif;
+        }
+        .flex-container {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            background-color: rgb(134, 34, 71);
+            padding: 15px;
+        }
+        .links {
+            font-family: "Belanosima", sans-serif;
+            color: white;
+            background-color: rgb(192, 61, 109);
+            margin-left: 15px;
+            padding: 8px 15px;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+
+
+        .club-box {
+            background-color: #fce4ec; 
+            width: 70%;
+            margin: 40px auto;
+            padding: 20px;
+            border: 1px solid black; 
+        }
+
+        h1 {
+            color: rgb(134, 34, 71);
+            text-align: center;
+        }
+
+        .input-area {
+            text-align: left;
+            margin-bottom: 20px;
+        }
+
+        select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: rgb(134, 34, 71);
+            color: white;
+            border: none;
+            cursor: pointer;
+            margin-top: 10px;
+            font-family: "Belanosima", sans-serif;
+        }
+
+        #clubdisplay {
+            background-color: white;
+            padding: 20px;
+            margin-top: 20px;
+            min-height: 100px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="flex-container">
+        <div class="elements1">
+            <a href="index.html" style="color: white; text-decoration: none; font-family: Belanosima; font-weight: 700;">Basilio State University ⭐</a>
+        </div>
+        <div class="elements2">
+            <a href="grades.html" class="links">Grades Calculator</a>
+            <a href="clubs.html" class="links">Clubs</a>
+        </div>
+    </div>
+
+    <div class="main">
+        <h1>School Clubs!</h1>
+
+        <label class="selectionlabel">Select a club:</label>
+        <select id="clubavailable" class="dropdown">
+            <option value="clubs">Fencing Club</option>
+            <option value="clubss">Modeling Club</option>
+            <option value="clubsss">Cooking Club</option>
+            <option value="clubssss">Sports Club</option>
+            <option value="clubsssss">ICT Club</option>
+            <option value="clubssssss">Glee Club</option>
+        </select>
+
+    <button type="button" py-click="display">Show Club Information</button>
+    </div>
+
+    <div id="clubdisplay">
+        <div id="displayTitle" class="infotitle"></div>
+        <div id="displayContent" class="infocontent"></div>
+    </div>
+
+    <script type="py" src="clubdetails.py"></script>
+</body>
+</html>
